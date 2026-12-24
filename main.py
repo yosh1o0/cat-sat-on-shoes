@@ -13,15 +13,20 @@ could not just move her. The final line keeps the paw-on-each-shoe
 detail, frames it as a message being sent while running late, and ends
 on the invented treaty neither party remembers signing, which turns
 cowardice into diplomacy.
+
+Revision 2 (after running it): 144 chars, within the 159 cap. The
+brief rewards warm shoes and the unblinking stare, both missing; the
+cat is now awake, warming both shoes, and holding eye contact, so the
+treaty punchline lands on a standoff instead of a nap.
 """
 
 import os
 from pathlib import Path
 
 LINE = (
-    "Running late: my cat is asleep across both my shoes, one paw on "
-    "each, and moving her now would violate a treaty neither of us "
-    "remembers signing."
+    "Running late: my cat is warming both my shoes, one paw on each, "
+    "staring at me like moving her would break a treaty I don't "
+    "remember signing."
 )
 
 
